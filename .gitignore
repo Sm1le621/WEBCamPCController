@@ -1,0 +1,11 @@
+# Виртуальное окружение Python
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Модель MediaPipe (~7 МБ) скачивается автоматически при первом запуске
+models/*.task
+models/*.part
